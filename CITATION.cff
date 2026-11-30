@@ -17,7 +17,7 @@ authors:
     affiliation: "FORMAS Research Center, Institute of Letters, Federal University of Bahia (UFBA)"
 license: MIT
 repository-code: "https://github.com/rgoliveirati/deconstructing-pt-oie"
-version: "1.2"
+version: "1.0"
 date-released: "2026-11-29"
 keywords:
   - Open Information Extraction
