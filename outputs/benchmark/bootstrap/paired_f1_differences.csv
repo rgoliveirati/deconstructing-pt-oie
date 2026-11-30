@@ -1,0 +1,5 @@
+system_a;system_b;protocol;delta_point;delta_mean;delta_median;ci_low;ci_high;prop_delta_gt_0;prop_delta_lt_0;n_samples
+pt_oie;ud_baseline;strict;0.008962;0.008938;0.009098;0.003682;0.013347;0.9987;0.0013;10000
+pt_oie;ud_baseline;tolerant;-0.016398;-0.016526;-0.016167;-0.032527;-0.002591;0.0078;0.9922;10000
+pt_oie;ud_baseline;bia_legacy;0.022091;0.022093;0.022093;0.006133;0.038127;0.9964;0.0036;10000
+pt_oie;ud_baseline;carb_style;0.024827;0.024926;0.024862;0.014225;0.035956;1.0;0.0;10000

@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Deconstructing PT-OIE-EXTRACTOR: code, data, and outputs"
+type: software
+authors:
+  - family-names: "Oliveira"
+    given-names: "Ricardo Gomes de"
+    orcid: "https://orcid.org/0009-0001-4623-2347"
+    affiliation: "FORMAS Research Center, Institute of Computing, Federal University of Bahia (UFBA)"
+  - family-names: "Claro"
+    given-names: "Daniela Barreiro"
+    orcid: "https://orcid.org/0000-0001-8586-1042"
+    affiliation: "FORMAS Research Center, Institute of Computing, Federal University of Bahia (UFBA)"
+  - family-names: "Araújo"
+    given-names: "Rerisson Cavalcante de"
+    orcid: "https://orcid.org/0000-0002-7255-5422"
+    affiliation: "FORMAS Research Center, Institute of Letters, Federal University of Bahia (UFBA)"
+license: MIT
+repository-code: "https://github.com/rgoliveirati/deconstructing-pt-oie"
+version: "1.2"
+date-released: "2026-11-29"
+keywords:
+  - Open Information Extraction
+  - Brazilian Portuguese
+  - Universal Dependencies
+  - BERTimbau
+  - attention
+  - ablation
+abstract: >-
+  Code, data, and outputs of PT-OIE-EXTRACTOR, a training-free Open Information
+  Extraction system for Brazilian Portuguese, with the 26-label ablation, the
+  attention controls, the rule audit, the open head search, and the evaluation
+  scripts behind every number of the article. The BIA corpus and the UD
+  Portuguese Bosque treebank are included under CC BY-SA 4.0.

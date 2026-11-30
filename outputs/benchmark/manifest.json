@@ -1,0 +1,335 @@
+{
+  "created_at": "2026-11-29T23:18:27.480983+00:00",
+  "started_at": "2026-11-29T23:16:20.987160+00:00",
+  "finished_at": "2026-11-29T23:18:27.480997+00:00",
+  "corpus": {
+    "path": "data/bia_gold_sentences.jsonl",
+    "sha256": "ddd882e93b3d7f9f5778f1a740e0f3854a193e00327082acc3d658bd6550b19e",
+    "n_sentences": 262,
+    "n_gold_triples": 427
+  },
+  "git": {
+    "commit": null,
+    "branch": "main",
+    "dirty": true
+  },
+  "environment": {
+    "collected_at": "2026-11-29T23:18:27.485680+00:00",
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "cpu_model": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "ram_total": "32592736 kB",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "memory_total": "6144 MiB",
+      "driver": "580.178.04"
+    },
+    "packages": {
+      "torch": "2.5.1+cu124",
+      "transformers": "4.48.2",
+      "stanza": "1.10.1",
+      "numpy": "2.2.5",
+      "pandas": "2.2.3",
+      "conllu": null,
+      "requests": "2.32.3",
+      "yaml": "6.0.2"
+    },
+    "cuda_available": true,
+    "cuda_version": "12.4",
+    "gpu_torch": "NVIDIA GeForce RTX 3050 6GB Laptop GPU"
+  },
+  "seed": 42,
+  "protocols": [
+    "strict",
+    "tolerant",
+    "bia_legacy",
+    "carb_style"
+  ],
+  "matching_thresholds": {
+    "tolerant_min_slot_f1": 0.7,
+    "carb_style_threshold": 0.6,
+    "carb_style_weights": {
+      "arg1": 0.35,
+      "rel": 0.3,
+      "arg2": 0.35
+    }
+  },
+  "systems": {
+    "pt_oie": {
+      "system": "pt_oie",
+      "status": "ok",
+      "reason": null,
+      "evidence": null,
+      "n_ok": 262,
+      "n_error": 0,
+      "n_triples": 538,
+      "started_at": "2026-11-29T23:16:21.171581+00:00",
+      "finished_at": "2026-11-29T23:17:27.682491+00:00",
+      "metadata": {
+        "config": {
+          "bert_model": "neuralmind/bert-base-portuguese-cased",
+          "bosque_path": "data/pt_bosque-ud-train.conllu",
+          "seed": 13,
+          "cop_mode": "full",
+          "theory_mode": "off",
+          "apply_theoretical_rules": false,
+          "no_attn": false,
+          "attn_decision_enabled": true,
+          "attn_rerank_enabled": true,
+          "heads_mode": "rank",
+          "top_k_heads": 10,
+          "attn_threshold": 0.0
+        },
+        "stanza_version": "1.10.1",
+        "transformers_version": "4.48.2",
+        "torch_version": "2.5.1+cu124",
+        "bert_checkpoint": "neuralmind/bert-base-portuguese-cased",
+        "device": "cuda",
+        "training_required": false,
+        "approx_parameters": "110M (BERTimbau base)",
+        "heads_meta": {
+          "mode": "rank",
+          "heads_s": [
+            [
+              3,
+              8
+            ],
+            [
+              5,
+              11
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              3
+            ]
+          ],
+          "heads_o": [
+            [
+              7,
+              10
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              8,
+              11
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "gains_s": [
+            {
+              "layer": 3,
+              "head": 8,
+              "gain": 0.21668283641338348
+            },
+            {
+              "layer": 5,
+              "head": 11,
+              "gain": 0.1357353925704956
+            },
+            {
+              "layer": 4,
+              "head": 8,
+              "gain": 0.10721949487924576
+            },
+            {
+              "layer": 5,
+              "head": 9,
+              "gain": 0.05463247373700142
+            },
+            {
+              "layer": 3,
+              "head": 3,
+              "gain": 0.04460621997714043
+            },
+            {
+              "layer": 2,
+              "head": 5,
+              "gain": 0.03795158118009567
+            },
+            {
+              "layer": 2,
+              "head": 4,
+              "gain": 0.029344884678721428
+            },
+            {
+              "layer": 3,
+              "head": 6,
+              "gain": 0.029184632003307343
+            },
+            {
+              "layer": 4,
+              "head": 2,
+              "gain": 0.018579117953777313
+            },
+            {
+              "layer": 5,
+              "head": 3,
+              "gain": 0.0036860937252640724
+            }
+          ],
+          "gains_o": [
+            {
+              "layer": 7,
+              "head": 10,
+              "gain": 0.09107135236263275
+            },
+            {
+              "layer": 7,
+              "head": 4,
+              "gain": 0.08678195625543594
+            },
+            {
+              "layer": 9,
+              "head": 7,
+              "gain": 0.0794236958026886
+            },
+            {
+              "layer": 10,
+              "head": 3,
+              "gain": 0.04173166677355766
+            },
+            {
+              "layer": 8,
+              "head": 11,
+              "gain": 0.03150886297225952
+            },
+            {
+              "layer": 7,
+              "head": 9,
+              "gain": 0.027032259851694107
+            },
+            {
+              "layer": 8,
+              "head": 6,
+              "gain": 0.027018528431653976
+            },
+            {
+              "layer": 11,
+              "head": 1,
+              "gain": 0.013779494911432266
+            },
+            {
+              "layer": 11,
+              "head": 8,
+              "gain": 0.01343169528990984
+            },
+            {
+              "layer": 11,
+              "head": 11,
+              "gain": 0.010985491797327995
+            }
+          ],
+          "head_analysis_valid": true
+        }
+      }
+    },
+    "ud_baseline": {
+      "system": "ud_baseline",
+      "status": "ok",
+      "reason": null,
+      "evidence": null,
+      "n_ok": 262,
+      "n_error": 0,
+      "n_triples": 605,
+      "started_at": "2026-11-29T23:17:27.682936+00:00",
+      "finished_at": "2026-11-29T23:18:27.478405+00:00",
+      "metadata": {
+        "config": {
+          "bert_model": "neuralmind/bert-base-portuguese-cased",
+          "bosque_path": "data/pt_bosque-ud-train.conllu",
+          "seed": 13,
+          "cop_mode": "full",
+          "theory_mode": "off",
+          "apply_theoretical_rules": false,
+          "no_attn": true
+        },
+        "stanza_version": "1.10.1",
+        "transformers_version": "4.48.2",
+        "torch_version": "2.5.1+cu124",
+        "bert_checkpoint": "neuralmind/bert-base-portuguese-cased",
+        "device": "cuda",
+        "training_required": false,
+        "approx_parameters": "0 (simbólico) + parser Stanza",
+        "heads_meta": {
+          "mode": "none",
+          "heads_s": [],
+          "heads_o": [],
+          "head_analysis_valid": false
+        }
+      }
+    }
+  },
+  "model_manifests": {},
+  "system_configs": {
+    "pt_oie": {
+      "name": "pt_oie",
+      "enabled": true,
+      "bosque_path": "data/pt_bosque-ud-train.conllu",
+      "seed": 13
+    },
+    "ud_baseline": {
+      "name": "ud_baseline",
+      "enabled": true,
+      "bosque_path": "data/pt_bosque-ud-train.conllu",
+      "seed": 13
+    }
+  }
+}

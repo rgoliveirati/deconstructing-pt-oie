@@ -1,0 +1,222 @@
+{
+  "created_at": "2026-11-29T23:34:17.444470+00:00",
+  "corpora": {
+    "BIA": 262
+  },
+  "config": {
+    "theory_mode": "annotate",
+    "strict_theory": false,
+    "e8_allow_clausal_args": true,
+    "s2_span_policy": "both"
+  },
+  "rules": [
+    {
+      "rule": "E1",
+      "evaluated": 605,
+      "rejected": 13,
+      "reject_rate_pct": 2.1487603305785123,
+      "per_corpus_rejected": {
+        "BIA": 13
+      },
+      "empirical": "rejeita",
+      "static_verdict": "ativa",
+      "static_mechanism": "além da realização verbal, exige vínculo de sujeito/objeto e forma copular/passiva compatível",
+      "agreement": true
+    },
+    {
+      "rule": "E2",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "dependente do corpus (não observada)",
+      "static_mechanism": "concordância Number/Person",
+      "agreement": true
+    },
+    {
+      "rule": "E3",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "dependente do corpus (não observada)",
+      "static_mechanism": "oração relativa não essencial no argumento",
+      "agreement": true
+    },
+    {
+      "rule": "E4",
+      "evaluated": 605,
+      "rejected": 36,
+      "reject_rate_pct": 5.950413223140496,
+      "per_corpus_rejected": {
+        "BIA": 36
+      },
+      "empirical": "rejeita",
+      "static_verdict": "ativa",
+      "static_mechanism": "rejeita quando o objeto tem preposição regente que não foi movida para rel; a anexação só cobre os padrões via obl",
+      "agreement": true
+    },
+    {
+      "rule": "E4_1",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "inerte por configuração",
+      "static_mechanism": "gated por strict_theory, que é False por default",
+      "agreement": true
+    },
+    {
+      "rule": "E4_2",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "tautologia",
+      "static_mechanism": "idêntica a E9",
+      "agreement": true
+    },
+    {
+      "rule": "E5",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "ativa",
+      "static_mechanism": "rejeita âncora argumental pobre (pronome relativo isolado)",
+      "agreement": false
+    },
+    {
+      "rule": "E6",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "tautologia",
+      "static_mechanism": "todos os ramos retornam True",
+      "agreement": true
+    },
+    {
+      "rule": "E7",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "tautologia",
+      "static_mechanism": "expressão `True if cond else True`",
+      "agreement": true
+    },
+    {
+      "rule": "E8",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "inerte por configuração",
+      "static_mechanism": "gated por e8_allow_clausal_args, True por default",
+      "agreement": true
+    },
+    {
+      "rule": "E9",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "tautologia",
+      "static_mechanism": "_detect_prepositional_locution só devolve a locução se ela já estiver contida em rel; o ramo else é sempre verdadeiro",
+      "agreement": true
+    },
+    {
+      "rule": "S1",
+      "evaluated": 605,
+      "rejected": 1,
+      "reject_rate_pct": 0.1652892561983471,
+      "per_corpus_rejected": {
+        "BIA": 1
+      },
+      "empirical": "rejeita",
+      "static_verdict": "ativa",
+      "static_mechanism": "factualidade/modalidade: rejeita hipotéticos e condicionais",
+      "agreement": true
+    },
+    {
+      "rule": "S2",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "inerte por configuração",
+      "static_mechanism": "s2_span_policy='both' por default retorna True",
+      "agreement": true
+    },
+    {
+      "rule": "S3",
+      "evaluated": 605,
+      "rejected": 17,
+      "reject_rate_pct": 2.809917355371901,
+      "per_corpus_rejected": {
+        "BIA": 17
+      },
+      "empirical": "rejeita",
+      "static_verdict": "ativa",
+      "static_mechanism": "oblíquo periférico anexado / nary_split não central",
+      "agreement": true
+    },
+    {
+      "rule": "S4",
+      "evaluated": 605,
+      "rejected": 11,
+      "reject_rate_pct": 1.8181818181818181,
+      "per_corpus_rejected": {
+        "BIA": 11
+      },
+      "empirical": "rejeita",
+      "static_verdict": "ativa",
+      "static_mechanism": "forma copular/passiva compatível com o padrão",
+      "agreement": true
+    },
+    {
+      "rule": "S5",
+      "evaluated": 605,
+      "rejected": 0,
+      "reject_rate_pct": 0.0,
+      "per_corpus_rejected": {
+        "BIA": 0
+      },
+      "empirical": "nunca rejeita",
+      "static_verdict": "tautologia",
+      "static_mechanism": "retorna True: não há inferência externa nesta implementação",
+      "agreement": true
+    }
+  ]
+}
