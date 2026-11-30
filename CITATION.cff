@@ -17,8 +17,8 @@ authors:
     affiliation: "FORMAS Research Center, Institute of Letters, Federal University of Bahia (UFBA)"
 license: MIT
 repository-code: "https://github.com/rgoliveirati/deconstructing-pt-oie"
-version: "1.0"
-date-released: "2026-11-29"
+version: "1.0.1"
+date-released: "2026-11-30"
 keywords:
   - Open Information Extraction
   - Brazilian Portuguese

@@ -1,4 +1,7 @@
-"""Redundância da referência do BIA: sentenças com duas variantes da mesma proposição.
+"""Estatísticas e redundância da referência do BIA (Seção 3.2 do artigo).
+
+Grava o número de triplas por sentença (média, mediana, máximo) e as sentenças
+com duas variantes da mesma proposição.
 
 Duas triplas de referência da mesma sentença são variantes da mesma proposição
 quando a sequência de palavras de uma (arg1 + rel + arg2) é subsequência da sequência
@@ -14,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import statistics
 import sys
 import unicodedata
 from collections import OrderedDict
@@ -53,10 +57,14 @@ def main(argv=None) -> int:
     for s in load_bia(args.gold):
         by_sentence.setdefault(s.sentence, []).extend((g.arg1, g.rel, g.arg2) for g in s.gold)
     redundant = sum(any(variants(x, y) for x, y in combinations(rows, 2)) for rows in by_sentence.values())
+    counts = [len(rows) for rows in by_sentence.values()]
     result = {
         "created_at": now_iso(),
         "n_sentences": len(by_sentence),
-        "n_gold": sum(map(len, by_sentence.values())),
+        "n_gold": sum(counts),
+        "gold_per_sentence_mean": sum(counts) / len(counts),
+        "gold_per_sentence_median": statistics.median(counts),
+        "gold_per_sentence_max": max(counts),
         "redundant_sentences": redundant,
         "redundant_sentence_pct": redundant / len(by_sentence) * 100,
     }
